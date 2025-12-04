@@ -1,0 +1,24 @@
+```python
+import random
+
+animals = ["cat", "dog", "rabbit", "elephant", "giraffe", "lion"]
+random_animal = random.choice(animals)
+print("Random animal: ", random_animal)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random_number = random.choice(numbers)
+print("Random number: ", random_number)
+
+colors = ["red", "blue", "green", "yellow", "purple", "orange"]
+random_color = random.choice(colors)
+print("Random color: ", random_color)
+
+dice_rolls = []
+for _ in range(3):
+    dice_roll = random.randint(1, 6)
+    dice_rolls.append(dice_roll)
+print("Dice rolls: ", dice_rolls)
+
+random_letter = chr(random.randint(65, 90))
+print("Random letter: ", random_letter)
+```
